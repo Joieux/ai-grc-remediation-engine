@@ -1,0 +1,5 @@
+{"as_of":"2026-12-19T12:00:00Z","open":[
+{"asset":"support-agent-prod","control":"LOG-01","owner":"Platform","severity":"high","status":"fail","evidence_ref":"baseline/LOG-01"},
+{"asset":"support-agent-prod","control":"ENC-01","owner":"Data","severity":"high","status":"unknown","evidence_ref":"baseline/ENC-01"},
+{"asset":"quality-review-prod","control":"LOG-01","owner":"Platform","severity":"high","status":"fail","evidence_ref":"baseline/QA-LOG-01"}
+]}

@@ -1,0 +1,79 @@
+{
+  "mode": "offline_preview_only",
+  "as_of": "2026-12-20T12:00:00+00:00",
+  "actions": [
+    {
+      "action": "hold_missing",
+      "issue": {
+        "asset": "quality-review-prod",
+        "control": "LOG-01",
+        "owner": "Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "baseline/QA-LOG-01"
+      }
+    },
+    {
+      "action": "update",
+      "issue": {
+        "asset": "support-agent-prod",
+        "control": "ENC-01",
+        "owner": "AI Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "monitor/2026-12-20T12:00:00+00:00/results/2"
+      }
+    },
+    {
+      "action": "create",
+      "issue": {
+        "asset": "support-agent-prod",
+        "control": "IAM-01",
+        "owner": "AI Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "monitor/2026-12-20T12:00:00+00:00/results/1"
+      }
+    },
+    {
+      "action": "propose_close",
+      "issue": {
+        "asset": "support-agent-prod",
+        "control": "LOG-01",
+        "owner": "AI Platform",
+        "severity": "high",
+        "status": "pass",
+        "evidence_ref": "monitor/2026-12-20T12:00:00+00:00/results/0"
+      }
+    }
+  ],
+  "next_ledger": {
+    "as_of": "2026-12-20T12:00:00+00:00",
+    "open": [
+      {
+        "asset": "quality-review-prod",
+        "control": "LOG-01",
+        "owner": "Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "baseline/QA-LOG-01"
+      },
+      {
+        "asset": "support-agent-prod",
+        "control": "ENC-01",
+        "owner": "AI Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "monitor/2026-12-20T12:00:00+00:00/results/2"
+      },
+      {
+        "asset": "support-agent-prod",
+        "control": "IAM-01",
+        "owner": "AI Platform",
+        "severity": "high",
+        "status": "fail",
+        "evidence_ref": "monitor/2026-12-20T12:00:00+00:00/results/1"
+      }
+    ]
+  }
+}

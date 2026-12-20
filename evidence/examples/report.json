@@ -1,0 +1,5 @@
+{"as_of":"2026-12-20T12:00:00Z","controls":[
+{"asset":"support-agent-prod","control":"LOG-01","owner":"Platform","severity":"high","status":"pass","evidence_ref":"run-002/LOG-01"},
+{"asset":"support-agent-prod","control":"ENC-01","owner":"Data","severity":"high","status":"fail","evidence_ref":"run-002/ENC-01"},
+{"asset":"support-agent-prod","control":"IAM-01","owner":"Identity","severity":"high","status":"fail","evidence_ref":"run-002/IAM-01"}
+]}

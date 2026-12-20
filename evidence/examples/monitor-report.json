@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-20T12:00:00+00:00",
+  "mode": "offline snapshots",
+  "results": [
+    {
+      "system": "support-agent-prod",
+      "control": "LOG-01",
+      "owner": "AI Platform",
+      "severity": "high",
+      "framework_reference": "NIST SP 800-53 Rev. 5 AU-12 (partial)",
+      "status": "PASS",
+      "reason": "matches approved baseline",
+      "expected": true,
+      "observed": true,
+      "captured_at": "2026-12-20T11:00:00Z"
+    },
+    {
+      "system": "support-agent-prod",
+      "control": "IAM-01",
+      "owner": "AI Platform",
+      "severity": "high",
+      "framework_reference": "NIST SP 800-53 Rev. 5 AC-6 (partial)",
+      "status": "FAIL",
+      "reason": "drift from approved baseline",
+      "expected": true,
+      "observed": false,
+      "captured_at": "2026-12-20T11:00:00Z"
+    },
+    {
+      "system": "support-agent-prod",
+      "control": "ENC-01",
+      "owner": "AI Platform",
+      "severity": "high",
+      "framework_reference": "NIST SP 800-53 Rev. 5 SC-28 (partial)",
+      "status": "FAIL",
+      "reason": "drift from approved baseline",
+      "expected": true,
+      "observed": false,
+      "captured_at": "2026-12-20T11:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  assurance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test remediation planning
+        run: python3 -m unittest discover -s evidence -v
+      - name: Verify monitor evidence handoff
+        run: |
+          mkdir -p out
+          python3 evidence/from_monitor.py evidence/examples/monitor-report.json > out/normalized.json
+          python3 evidence/reconcile.py out/normalized.json evidence/examples/previous.json > out/preview.json
+          diff -u evidence/examples/monitor-preview.json out/preview.json
