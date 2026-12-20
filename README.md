@@ -21,12 +21,14 @@ python3 evidence/reconcile.py out/normalized.json evidence/examples/previous.jso
 
 Compare the result with [monitor-preview.json](evidence/examples/monitor-preview.json). The expected actions are create, update, hold missing, and propose close. This is a dry-run preview, not an API integration.
 
-## Portfolio scope
+## Scope and limitations
 
-AI-assisted portfolio prototype for a fictional enterprise AI service. Uses synthetic data and is not a production implementation, audit opinion or certification.
+This reference implementation uses synthetic data for demonstration and testing. Development was AI-assisted. It is not a production deployment, audit opinion, or certification.
 
-## Related portfolio projects
+## Related projects
 
-- [Policy as code for AI production releases](https://github.com/Joieux/ai-policy-as-code)
-- [Continuous control monitoring and evidence](https://github.com/Joieux/ai-compliance-as-code)
+- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code)
+- [Continuous AI control monitoring](https://github.com/Joieux/ai-compliance-as-code)
 - [Evidence-to-remediation workflow](https://github.com/Joieux/ai-grc-remediation-engine)
+- [AI risk registry and RACI matrix](https://github.com/Joieux/ai-risk-registry)
+- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-generator)
