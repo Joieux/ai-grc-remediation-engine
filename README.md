@@ -27,8 +27,8 @@ This reference implementation uses synthetic data for demonstration and testing.
 
 ## Related projects
 
-- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code)
+- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code-portfolio)
 - [Continuous AI control monitoring](https://github.com/Joieux/ai-compliance-as-code)
 - [Evidence-to-remediation workflow](https://github.com/Joieux/ai-grc-remediation-engine)
 - [AI risk registry and RACI matrix](https://github.com/Joieux/ai-risk-registry)
-- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-generator)
+- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-portfolio)
