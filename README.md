@@ -23,7 +23,7 @@ Compare the result with [monitor-preview.json](evidence/examples/monitor-preview
 
 ## Scope and limitations
 
-This reference implementation uses synthetic data for demonstration and testing. Development was AI-assisted. It is not a production deployment, audit opinion, or certification.
+This reference implementation uses synthetic data for demonstration and testing. It is not a production deployment, audit opinion, or certification.
 
 ## Related projects
 
