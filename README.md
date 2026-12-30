@@ -1,6 +1,10 @@
 # Evidence-to-Remediation Preview
 Turn normalized control results into a GRC review queue. The unique key is asset plus control. New failures or unknowns propose creation, a material change proposes an update, fresh passing evidence proposes closure, and a control missing from the new report is held open. Unchanged results don't open duplicate issues. Older and same-time reports are rejected, as are duplicate keys. A fresh report only proves closure eligibility if the upstream collector can be trusted.
 
+## Visual Preview
+
+![Evidence-to-Remediation cross-project preview showing create, update, hold missing, and propose close actions](docs/screenshots/remediation-preview.svg)
+
 ```sh
 python3 -m unittest discover -s evidence -v
 python3 evidence/reconcile.py evidence/examples/report.json evidence/examples/previous.json
