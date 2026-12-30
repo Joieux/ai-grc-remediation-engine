@@ -1,4 +1,7 @@
 # Evidence-to-Remediation Preview
+
+[![Portfolio checks](https://github.com/Joieux/ai-grc-remediation-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Joieux/ai-grc-remediation-engine/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-155142.svg)](LICENSE)
 Turn normalized control results into a GRC review queue. The unique key is asset plus control. New failures or unknowns propose creation, a material change proposes an update, fresh passing evidence proposes closure, and a control missing from the new report is held open. Unchanged results don't open duplicate issues. Older and same-time reports are rejected, as are duplicate keys. A fresh report only proves closure eligibility if the upstream collector can be trusted.
 
 ## Visual Preview
